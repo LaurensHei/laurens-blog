@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+  {% for page in section.pages %}
+    <div class="post-row">
+      <time>{{ page.date }}</time>
+      <a href="{{ page.permalink }}">{{ page.title }}</a>
+    </div>
+  {% endfor %}
+{% endblock %}
